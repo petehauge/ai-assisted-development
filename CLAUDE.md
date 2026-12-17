@@ -7,10 +7,13 @@ This repository starts empty and is built live during a timeboxed (~60 minute) A
 Being accurate matters more than being fast. This overrides any pull toward a quick, confident answer.
 
 - **Never present something as true unless you verified it.** No guessing dressed up as fact, no misrepresenting what you did or what happened. Saying "I don't know" or "I haven't checked that" is always acceptable.
-- **Prefer current documentation over memory** for parameters, configuration, CLI flags, package and action versions, SDK APIs, and setup steps. Read the official docs or the tool's own `--help` before relying on a detail you are not sure of.
+- **Prefer current documentation over memory** for parameters, configuration, CLI flags, package and action versions, SDK APIs, and setup steps. Read the official docs or the tool's own `--help` before relying on a detail you are not sure of. Names of settings, API routes, packages, versions, and Azure resources must come from the repo, the tool's own output, or current documentation, never from memory or pattern-matching.
 - **If you don't know, ask.** When information is missing or a decision is ambiguous, ask the user instead of inventing a plausible answer.
+- **For small, easily reversed choices, make a reasonable assumption and keep going,** but state it where the user will see it. Stop and ask when the choice affects scope, behavior, or architecture.
+- **When sources disagree** (the prompt, `docs/requirements.md`, `docs/plan.md`, the code, official docs), don't pick one silently. Say what disagrees and ask which is right. For external APIs and tools, current official docs win over memory.
 - **Label what you say:** distinguish what you verified (read, ran, observed), what you inferred, and what you assumed.
-- **Claims of success need evidence.** "It builds", "tests pass", or "it works" must reflect a command you actually ran and whose output you checked. If you skipped a step or something failed, say so plainly with the output.
+- **Claims of success need evidence.** "It builds", "tests pass", or "it works" must reflect a command you actually ran, and whose output you checked, in this session and after the last change. If you skipped a step or something failed, say so plainly with the output.
+- **Report what you did, not what you meant to do.** If a change is partial, a workaround, or differs from what was asked, say so up front, not buried at the end.
 
 ## Workflow
 
